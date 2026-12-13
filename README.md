@@ -12,6 +12,18 @@
 
 SolarSystem Pro is an interactive 3D orrery and atlas of 484 worlds: planets, dwarf planets, moons and small bodies, with real positions for any date, guided tours, eclipses and comparisons. Everything works offline. No internet permission.
 
+### Explore
+
+- **3D orrery:** Real positions for any date, computed offline.
+- **484 worlds:** Planets, dwarf planets, moons and small bodies.
+- **3D globes:** Surface maps with date-based lighting.
+
+### Discover
+
+- **Guided tours:** Journeys to the outer planets and beyond.
+- **Eclipses and transits:** Upcoming events worked out on the phone.
+- **Comparisons:** Sizes and distances side by side.
+
 ## Download the SolarSystem Pro APK
 
 - **Official download:** [torusapps.com/solarsystempro](https://torusapps.com/solarsystempro/), with the app's screens, release notes and privacy X-ray.
